@@ -6,6 +6,10 @@ I found this website that features content (posts, guides, tutorials, discussion
 
 YI-KAI HUANG(Daniel): That seems like a pretty solid website!
 dev.to has a super casual vibe, which makes it feel way less intimidating 
-compared to some other tech forums. I¡¯m kinda surprised by how many different
-sections you can find there¡ªpeople share everything including just random thoughts about coding life.
+compared to some other tech forums. Iï¿½ï¿½m kinda surprised by how many different
+sections you can find thereï¿½ï¿½people share everything including just random thoughts about coding life.
 Pretty cool spot  if you wanna pick up tips or just see what other folks are building.
+
+### Chengqi Li:
+
+Chengqi Li: Website looks great! Already found an interesting article to read. While it sounds great in theory though, some downsides is of course problems you'd see in any "indie" social media sites. In practice there's not many interactions on the site, and though there's many interesting articles to read, engagement within and discussion is quite low from what I've observed. Great resource though!
